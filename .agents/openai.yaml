@@ -1,0 +1,5 @@
+skills:
+  - path: ../skills/plan-task
+  - path: ../skills/implement-task
+  - path: ../skills/verify-task
+  - path: ../skills/fix-failure

@@ -1,0 +1,15 @@
+{
+  "name": "local-tools",
+  "interface": {
+    "displayName": "Local Tools"
+  },
+  "plugins": [
+    {
+      "name": "common-skill-pack",
+      "source": {
+        "path": "./plugins/common-skill-pack"
+      }
+    }
+  ]
+}
+
